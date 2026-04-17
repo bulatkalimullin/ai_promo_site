@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #ff6b35;
+  --primary-dark: #e55a2b;
+  --primary-light: #ff8c5a;
+  --accent: #ffd700;
+  --accent-soft: #ffe066;
+  --background: #f8f8f8;
+  --background-alt: #e8e8e8;
+  --surface: #ffffff;
+  --border: #d0d0d0;
+  --concrete: #b0b0b0;
+  --metal: #4a4a4a;
+  --text-main: #1a1a1a;
+  --text-secondary: #666666;
+  --text-on-primary: #ffffff;
+  --success: #4caf50;
+  --warning: #ff9800;
+  --error: #e53935;
+  --link: #ff6b35;
+  --link-hover: #e55a2b;
+  --neon-glow: #ff6b35;
+  --sky: #00aeef;
+
+  --font-base: "Bebas Neue", "Impact", "Arial Black", sans-serif;
+  --font-heading: "Bebas Neue", "Impact", sans-serif;
+  --font-body: "Roboto Condensed", "Arial Narrow", sans-serif;
+  --font-mono: "Fira Code", monospace;
+
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --shadow-soft: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --shadow-elevated: 0 12px 40px rgba(0, 0, 0, 0.16);
+  --shadow-neon: 0 0 30px rgba(255, 107, 53, 0.5);
+  --focus-ring: 0 0 0 3px rgba(255, 107, 53, 0.5);
+  --hover-transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--background);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+  transition: var(--hover-transition);
+}
+
+a:hover {
+  color: var(--link-hover);
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+@layer components {
+  .brand-heading {
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .primary-button {
+    background: linear-gradient(135deg, #ff6b35 0%, #e55a2b 100%);
+    color: var(--text-on-primary);
+    border-radius: var(--radius-sm);
+    box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+    transition: var(--hover-transition);
+  }
+
+  .primary-button:hover {
+    background: linear-gradient(135deg, #e55a2b 0%, #d44920 100%);
+    box-shadow: 0 8px 25px rgba(255, 107, 53, 0.6);
+  }
+
+  .secondary-button {
+    background: var(--surface);
+    color: var(--primary);
+    border: 2px solid var(--primary);
+    transition: var(--hover-transition);
+  }
+
+  .secondary-button:hover {
+    background: var(--primary);
+    color: var(--text-on-primary);
+  }
+
+  .section-shell {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  @media (min-width: 768px) {
+    .section-shell {
+      padding-top: 100px;
+      padding-bottom: 100px;
+    }
+  }
+}

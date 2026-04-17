@@ -1,0 +1,173 @@
+{
+    "colors": {
+        "primary": "#FF6B35",
+        "primaryDark": "#E55A2B",
+        "primaryLight": "#FF8C5A",
+        "accent": "#FFD700",
+        "accentSoft": "#FFE066",
+        "background": "#F8F8F8",
+        "backgroundAlt": "#E8E8E8",
+        "surface": "#FFFFFF",
+        "border": "#D0D0D0",
+        "concrete": "#B0B0B0",
+        "metal": "#4A4A4A",
+        "textMain": "#1A1A1A",
+        "textSecondary": "#666666",
+        "textOnPrimary": "#FFFFFF",
+        "success": "#4CAF50",
+        "warning": "#FF9800",
+        "error": "#E53935",
+        "link": "#FF6B35",
+        "linkHover": "#E55A2B",
+        "neonGlow": "#FF6B35",
+        "sky": "#00AEEF"
+    },
+    "typography": {
+        "fontFamilyBase": "'Bebas Neue', 'Impact', 'Arial Black', sans-serif",
+        "fontFamilyHeading": "'Bebas Neue', 'Impact', sans-serif",
+        "fontFamilyBody": "'Roboto Condensed', 'Arial Narrow', sans-serif",
+        "fontFamilyMono": "'Fira Code', monospace",
+        "baseFontSize": "16px",
+        "lineHeight": 1.6,
+        "headings": {
+            "h1": {
+                "fontSize": "48px",
+                "fontWeight": 700,
+                "lineHeight": 1.1,
+                "letterSpacing": "0.1em",
+                "textTransform": "uppercase"
+            },
+            "h2": {
+                "fontSize": "36px",
+                "fontWeight": 700,
+                "lineHeight": 1.2,
+                "letterSpacing": "0.05em",
+                "textTransform": "uppercase"
+            },
+            "h3": {
+                "fontSize": "28px",
+                "fontWeight": 600,
+                "lineHeight": 1.3
+            },
+            "h4": {
+                "fontSize": "22px",
+                "fontWeight": 600,
+                "lineHeight": 1.3
+            }
+        },
+        "text": {
+            "body": {
+                "fontSize": "16px",
+                "fontWeight": 400
+            },
+            "small": {
+                "fontSize": "14px",
+                "fontWeight": 400
+            },
+            "button": {
+                "fontSize": "16px",
+                "fontWeight": 700,
+                "letterSpacing": "0.05em",
+                "textTransform": "uppercase"
+            }
+        }
+    },
+    "buttons": {
+        "primary": {
+            "background": "linear-gradient(135deg, #FF6B35 0%, #E55A2B 100%)",
+            "color": "#FFFFFF",
+            "hoverBackground": "linear-gradient(135deg, #E55A2B 0%, #D44920 100%)",
+            "borderRadius": "8px",
+            "padding": "14px 28px",
+            "boxShadow": "0 6px 20px rgba(255,107,53,0.4)",
+            "hoverShadow": "0 8px 25px rgba(255,107,53,0.6)"
+        },
+        "secondary": {
+            "background": "#FFFFFF",
+            "color": "#FF6B35",
+            "borderColor": "#FF6B35",
+            "borderWidth": "2px",
+            "hoverBackground": "#FF6B35",
+            "hoverColor": "#FFFFFF",
+            "borderRadius": "0",
+            "padding": "14px 28px"
+        },
+        "ghost": {
+            "background": "transparent",
+            "color": "#1A1A1A",
+            "hoverBackground": "rgba(255,107,53,0.1)",
+            "borderRadius": "4px",
+            "padding": "12px 24px"
+        },
+        "neon": {
+            "background": "transparent",
+            "color": "#FF6B35",
+            "textShadow": "0 0 10px rgba(255,107,53,0.8)",
+            "border": "1px solid rgba(255,107,53,0.5)",
+            "padding": "12px 24px"
+        }
+    },
+    "layout": {
+        "containerWidth": "1280px",
+        "borderRadiusLg": "16px",
+        "borderRadiusMd": "12px",
+        "borderRadiusSm": "8px",
+        "borderRadiusNone": "0",
+        "shadowSoft": "0 8px 32px rgba(0,0,0,0.12)",
+        "shadowElevated": "0 12px 40px rgba(0,0,0,0.16)",
+        "shadowNeon": "0 0 30px rgba(255,107,53,0.5)",
+        "sectionPaddingY": "100px",
+        "sectionPaddingX": "40px",
+        "cardPadding": "32px",
+        "gutter": "24px"
+    },
+    "cards": {
+        "default": {
+            "background": "#FFFFFF",
+            "border": "1px solid #D0D0D0",
+            "borderRadius": "12px",
+            "boxShadow": "0 8px 32px rgba(0,0,0,0.12)",
+            "hoverShadow": "0 12px 40px rgba(0,0,0,0.16)"
+        },
+        "concrete": {
+            "background": "linear-gradient(135deg, #B0B0B0 0%, #A0A0A0 100%)",
+            "border": "none",
+            "borderRadius": "8px",
+            "boxShadow": "inset 0 4px 12px rgba(0,0,0,0.2)"
+        }
+    },
+    "header": {
+        "background": "linear-gradient(135deg, #00AEEF 0%, #007BB5 100%)",
+        "color": "#FFFFFF",
+        "height": "80px"
+    },
+    "hero": {
+        "minHeight": "100vh",
+        "backgroundSize": "cover",
+        "backgroundPosition": "center",
+        "overlay": "rgba(0,0,0,0.4)"
+    },
+    "states": {
+        "focusRing": "0 0 0 3px rgba(255,107,53,0.5)",
+        "disabledOpacity": 0.5,
+        "hoverTransition": "all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94)"
+    },
+    "effects": {
+        "graffitiShadow": "3px 3px 0 #FF6B35, 6px 6px 0 #FFD700",
+        "motionBlur": "0 2px 10px rgba(0,0,0,0.3)",
+        "rampGradient": "linear-gradient(45deg, #FF6B35, #FFD700, #FF6B35)"
+    },
+    "responsive": {
+        "mobile": {
+            "containerWidth": "100%",
+            "fontScale": 0.9,
+            "sectionPaddingY": "60px"
+        },
+        "tablet": {
+            "containerWidth": "90%",
+            "fontScale": 0.95
+        }
+    },
+    "theme": "aida-extreme-park",
+    "version": "1.0.0"
+}
